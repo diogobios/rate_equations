@@ -1,0 +1,19 @@
+------------------------------ composto 1' (A')                    
+arad:  152.6 
+anrad: 847.4
+emitting state: 5D0           
+absorbing state: S0           
+
+S0     S1     128.2         
+S1     S0     8.850e6
+S1     T1     3.94e7             
+T1     S0     5.618e3
+5DJ    5D0    1e6    
+S1     5DJ    3.9e2 
+5DJ    S1     1e-24 
+T1     5DJ    1.2e7  
+5DJ    T1     6.1e-5  
+T1     5D0    9.6e1 
+5D0    T1     1e-29
+------------------------------
+
