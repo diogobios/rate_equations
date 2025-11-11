@@ -13,8 +13,8 @@ CPU = 2
 
 TEST_RATES = True
 
-#to_parametrize = [("S1", "S0", 8), ("S1", "T1", 8), ("T1", "S0", 8)]
-to_parametrize = [("S1", "T4", 8), ("T4", "T1", 8), ("T4", "S0", 8), ("T1", "S0", 8)]
+to_parametrize = [("S1", "S0", 8), ("S1", "T1", 8), ("T1", "S0", 8)]
+#to_parametrize = [("S1", "T4", 8), ("T4", "T1", 8), ("T4", "S0", 8), ("T1", "S0", 8)]
 
 
 class Data:
